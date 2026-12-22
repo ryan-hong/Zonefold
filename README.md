@@ -5,6 +5,10 @@
 <h1 align="center">Zonefold</h1>
 
 <p align="center">
+  <a href="#get-started"><img src="https://img.shields.io/badge/status-Pre--release-9a5700" alt="Pre-release"></a>
+</p>
+
+<p align="center">
   A free, open-source window tiler for macOS. Design a layout for each display, then hold <kbd>Shift</kbd> and drag windows into place.
 </p>
 
