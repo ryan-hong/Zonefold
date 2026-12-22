@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Zonefold</string>
+<key>CFBundleDisplayName</key><string>Zonefold</string>
+<key>CFBundleExecutable</key><string>Zonefold</string>
+<key>CFBundleIdentifier</key><string>local.zonefold.desktop</string>
+<key>CFBundleIconFile</key><string>ZonefoldApp.icns</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSAccessibilityUsageDescription</key><string>Zonefold needs to move and resize the windows you snap.</string>
+</dict></plist>
