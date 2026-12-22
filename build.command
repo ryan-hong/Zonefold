@@ -10,6 +10,7 @@ swiftc "${opts[@]}" Sources/{Layout,Tiling,Windows}.swift Tests/Preview/main.swi
 bundle=".build/Zonefold.app"
 mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources"
 cp Info.plist "$bundle/Contents/"
+cp LICENSE "$bundle/Contents/Resources/LICENSE.txt"
 plutil -lint "$bundle/Contents/Info.plist"
 swiftc "${opts[@]}" Tools/Icon.swift -o .build/icon
 .build/icon

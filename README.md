@@ -36,3 +36,9 @@ Use Preview Zones in the menu bar to show the layout for two seconds on the sele
 ## Privacy
 
 Zonefold uses macOS Accessibility to move and resize other apps' windows. Layouts and preferences stay on your Mac. The app has no analytics or network requests.
+
+## License
+
+Zonefold is free and open source under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`).
+
+You can use, modify and share Zonefold. If you distribute a modified version, you must license it under GPLv3 and identify your changes. If you distribute a compiled app, you must also make the corresponding source available to recipients as described in the license.
