@@ -2,7 +2,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p .build/cache
-opts=(-swift-version 5 -target "$(uname -m)-apple-macosx14.0" -module-cache-path "$PWD/.build/cache")
+# Keep Swift's module cache path consistent even when the checkout path varies in case.
+opts=(-swift-version 5 -target "$(uname -m)-apple-macosx14.0" -module-cache-path "$(/bin/pwd -P)/.build/cache")
 swiftc "${opts[@]}" Sources/Layout.swift Tests/main.swift -o .build/checks
 .build/checks
 swiftc "${opts[@]}" Sources/{Layout,Tiling,Windows}.swift Tests/Preview/main.swift -o .build/preview-test

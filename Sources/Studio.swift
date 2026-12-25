@@ -80,15 +80,18 @@ private struct CanvasView: View {
                     let active = editing ? selected == i : (hover ?? 0) == i
                     let w = g.size.width*r.width
                     let h = g.size.height*r.height
+                    let fontSize: CGFloat = min(19, h * 0.31, w * 0.3)
+                    let badgeSize: CGFloat = min(36, h * 0.58, w * 0.7)
                     ZStack {
                         RoundedRectangle(cornerRadius:10)
                             .fill(active ? sky.opacity(0.27) : Color.white.opacity(0.085))
                         RoundedRectangle(cornerRadius:10)
                             .strokeBorder(active ? sky : Color.white.opacity(0.24),lineWidth:active ? 2 : 1)
                         VStack(spacing:5) {
-                            Text(String(i+1)).font(.system(size:min(19,h*0.31,w*0.3),weight:.semibold,design:.rounded))
+                            Text(String(i+1))
+                                .font(.system(size:fontSize,weight:.semibold,design:.rounded))
                                 .foregroundStyle(active ? ink : Color.white)
-                                .frame(width:min(36,h*0.58,w*0.7),height:min(36,h*0.58,w*0.7))
+                                .frame(width:badgeSize,height:badgeSize)
                                 .background(active ? sky : Color.white.opacity(0.13),in:RoundedRectangle(cornerRadius:10))
                             if h > 91 && w > 96 {
                                 Text("\(Int((r.width*100).rounded()))% × \(Int((r.height*100).rounded()))%")
